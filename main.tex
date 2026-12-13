@@ -1,0 +1,88 @@
+\documentclass{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{amsthm}
+
+\title{\textbf{MATH 311.} Topics in Applied Mathematics}
+\author{Nguyen H$\ell$am}
+\date{\textbf{Fall 2026}}
+
+\begin{document}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\newtheorem{example}{Ex}
+
+\maketitle
+    Linear algebra and vectorial calculus; including systems of linear equations, matrices, determinants, vector spaces, linear transformations, eigenvalues and eigenvectors, diagonalization, inner product spaces, orthogonal functions; vector analysis, including gradient, divergence, curl, line and surface integrals, Gauss', Green's and Stokes' theorems. Content based on Texas A\&M University's Fall 2026 MATH 311 503 course, instructed by Prof. Runjie Hu. Document compiled by Nguyen H$\ell$am.
+\tableofcontents
+
+\newpage
+
+\section{Matrices \& Vector Spaces}
+    \subsection{Systems of Linear Equations}
+        A \textbf{linear} equation of $n$ variables is an equation of the form:
+        \[
+            a_{1}x_{1} + a_{2}x_{2} + \cdots + a_{n}x_{n} = b,
+        \]
+        where $a_{1}, a_{2},\cdots, a_{n}$ are constants and $x_{1}, x_{2},\cdots, x_{n}$ are variables. A \textbf{linear system} of $m$ equations in $n$ variables is of the form:
+        \[
+            \left\{\begin{array}{ccccccccc}
+                a_{1.1}x_{1} & + & a_{1.2}x_{2} & + & \cdots & + & a_{1.n}x_{n} & = & b_{1} \\
+                a_{2.1}x_{1} & + & a_{2.2}x_{2} & + & \cdots & + & a_{2.n}x_{n} & = & b_{2} \\
+                 &  &  &  & \vdots &  &  &  &  \\
+                a_{m.1}x_{1} & + & a_{m.2}x_{2} & + & \cdots & + & a_{m.n}x_{n} & = & b_{m} \\ 
+            \end{array}\right.
+        \]
+
+        \begin{definition}
+            A \textbf{solution} of a linear system is an ordered $n$-tuple of numbers $\left( x_{1} = \alpha_{1}, x_{2} = \alpha_{2}, \cdots, x_{n} = \alpha_{n} \right)$ which makes every equation hold. The set of all solutions of a linear system is called the \textbf{solution set}.
+        \end{definition}
+
+        \subsubsection*{Elementary Row Operations of Linear Systems:}
+            \begin{enumerate}
+                \item Swap two equations.
+                \item Multiply one row by a non-zero scalar.
+                \item Add a scalar multiple of one row to another row.
+            \end{enumerate}
+
+        \begin{example}
+            Solve the following linear system of equations.
+            \[
+                \left\{\begin{array}{rcrcr}
+                    2x_{1} & + & x_{2} & = & 5 \\
+                    x_{1} & + & x_{2} & = & 4
+                \end{array}\right.
+            \]
+        \end{example}
+        
+    \subsection{Row Echelon Form \& Reduced Row Echelon Form}
+    \subsection{Matrix Operations}
+    \subsection{Determinant}
+    \subsection{Vector Spaces}
+    \subsection{Subspaces}
+    \subsection{Basis \& Dimension}
+    \subsection{Transition Matrices}
+
+\section{Transformations \& Inner Product}
+    \subsection{Linear Transformations}
+    \subsection{Matrix Representations of Linear Transformations}
+    \subsection{Inner Product}
+    \subsection{Orthogonality}
+    \subsection{Gram-Schmidt Process}
+    \subsection{Least Squares Method}
+    \subsection{Eigenvalues \& Eigenvectors}
+    \subsection{Systems of Differential Equations}
+
+\section{Vectorial Calculus}
+    \subsection{Multivariable Functions}
+    \subsection{Line Integrals}
+    \subsection{Curl \& Divergence}
+    \subsection{Gradient Theorem}
+    \subsection{Surface Integrals}
+    \subsection{Stokes' Theorem \& Green's Theorem}
+    \subsection{Gauss' Theorem}
+
+\end{document}
